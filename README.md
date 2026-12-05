@@ -10,7 +10,7 @@ Add this to your `.pre-commit-config.yaml`:
 
 ```yaml
 - repo: https://github.com/hoxbro/ty-pre-commit
-  rev: v1.1.0
+  rev: v1.2.0
   hooks:
     - id: ty-check
 ```
